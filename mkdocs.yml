@@ -1,0 +1,125 @@
+site_name: Mindustry Modding Encyclopedia
+site_description: A comprehensive guide to modding Mindustry
+site_author: Your Name Here
+site_url: https://AmbientPush.github.io/Mindustry-Modding-Encyclopedia
+
+repo_name: AmbientPush/Mindustry-Modding-Encyclopedia
+repo_url: https://github.com/AmbientPush/Mindustry-Modding-Encyclopedia
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: deep orange
+      accent: orange
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: deep orange
+      accent: orange
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/AmbientPush/Mindustry-Modding-Encyclopedia
+
+nav:
+  - Home: index.md
+  - Getting Started:
+    - getting-started/index.md
+    - getting-started/setup.md
+    - getting-started/first-mod.md
+    - getting-started/mod-structure.md
+    - getting-started/json-basics.md
+  - Blocks:
+    - blocks/index.md
+    - Turrets:
+      - blocks/turrets/index.md
+      - blocks/turrets/basic-turrets.md
+      - blocks/turrets/properties.md
+    - Crafters:
+      - blocks/crafters/index.md
+      - blocks/crafters/recipes.md
+    - Power:
+      - blocks/power/index.md
+      - blocks/power/generators.md
+      - blocks/power/nodes.md
+    - Distribution:
+      - blocks/distribution/index.md
+      - blocks/distribution/conveyors.md
+      - blocks/distribution/routers.md
+    - Walls:
+      - blocks/walls/index.md
+      - blocks/walls/properties.md
+  - Units:
+    - units/index.md
+    - Ground: units/ground/index.md
+    - Naval: units/naval/index.md
+    - Air: units/air/index.md
+    - Support: units/support/index.md
+  - Weapons:
+    - weapons/index.md
+    - Bullets: weapons/bullets/index.md
+    - Lasers: weapons/lasers/index.md
+    - Missiles: weapons/missiles/index.md
+    - Special Weapons: weapons/special/index.md
+  - Visual Effects: visual-effects/index.md
+  - Status Effects: status-effects/index.md
+  - AI: ai/index.md
+  - Planets: planets/index.md
+  - Sectors: sectors/index.md
+  - Production Chains: production-chains/index.md
+  - Design Theory:
+    - design-theory/index.md
+    - Visual Effect Design: design-theory/visual-effect-design/index.md
+    - Unit Design: design-theory/unit-design/index.md
+    - Turret Design: design-theory/turret-design/index.md
+    - Progression Design: design-theory/progression-design/index.md
+    - Resource Design: design-theory/resource-design/index.md
+  - Optimization: optimization/index.md
+  - Troubleshooting: troubleshooting/index.md
+  - Appendix: appendix/index.md
